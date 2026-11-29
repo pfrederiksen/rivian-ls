@@ -1,3 +1,5 @@
+![rivian-ls](docs/images/header.png)
+
 # rivian-ls
 
 A production-quality terminal UI (TUI) and headless CLI tool for monitoring Rivian vehicle telemetry in real-time.
@@ -303,7 +305,7 @@ rivian-ls status --vehicle 1
 
 ## Development
 
-See [CLAUDE.md](CLAUDE.md) for development workflow, testing, and architecture details.
+See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for development workflow, testing, and architecture details.
 
 ## Architecture
 

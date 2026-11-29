@@ -1,4 +1,4 @@
-# CLAUDE.md - Developer Documentation
+# Developer Documentation
 
 This document contains development workflow, architecture decisions, and implementation notes for the `rivian-ls` project.
 
@@ -970,7 +970,7 @@ When adding a new feature:
 2. ✅ Write tests FIRST (TDD where possible)
 3. ✅ Implement the feature
 4. ✅ Run `make check` locally
-5. ✅ Update documentation (README.md, CLAUDE.md, or docs/)
+5. ✅ Update documentation (README.md or docs/)
 6. ✅ Commit with clear message
 7. ✅ Open PR to `main`
 8. ✅ Ensure CI passes
